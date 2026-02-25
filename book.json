@@ -1,0 +1,10 @@
+{
+	"bookId": 101,
+	"name": "Spring",
+	"price": 450.0,
+	"author": {
+		"authorName": "Rod Johnson",
+		"authorEmail": "rod@gmail.com",
+		"authorPhno": 9049512140
+	}
+}
